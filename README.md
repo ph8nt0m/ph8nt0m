@@ -24,6 +24,7 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 ### Side projects
 | Project | What it does | Stack |
 |---|---|---|
+| [veriqo](https://github.com/ph8nt0m/veriqo) | Self-hosted AI code review engine + dashboard — reviews a whole GitHub org from a daemon with your own Claude Code credentials. Built for and used on our team's PRs | TypeScript, Claude Code, GitHub App |
 | [oncue](https://github.com/ph8nt0m/oncue) | An attention queue for AI coding agents — shows which sessions are waiting on *you*, most urgent first | Rust, TUI |
 | [jukebox](https://github.com/ph8nt0m/jukebox) | Office jukebox: queue YouTube songs from your phone, vote, react, see synced lyrics | Cloudflare Workers, Durable Objects, WebSocket |
 
