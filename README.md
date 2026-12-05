@@ -18,7 +18,7 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 ### Also — Rocketpunch (career platform), frontend lead → full stack, still maintaining the platform
 - **Rocketpunch 3.0** — rebuilt the web app with Next.js SSR and owned web releases for 1.5 years: 750+ merged PRs, 550+ reviews of teammates' PRs, E2E coverage 15 → 53 scenarios
 - **Non-custodial Web3 wallet** — designed and built solo, front to back: Turnkey MPC, EVM / Solana / Tron, swaps & bridges, gas sponsorship; later split the wallet into its own NestJS service with a zero-downtime cutover
-- **[rockets.app](https://rockets.app)** — ENS subname service: 3 Solidity contracts (incl. EIP-3668 CCIP-Read L1 resolver), gasless registration via ERC-4337, async pipeline on AWS SQS + Lambda
+- **rockets.app** — ENS subname service: 3 Solidity contracts (incl. EIP-3668 CCIP-Read L1 resolver), gasless registration via ERC-4337, async pipeline on AWS SQS + Lambda
 - **BFF** — moved web, console and wallet traffic behind a NestJS BFF; full cutover with zero 5xx and 48/48 response-parity tests
 - **Cost & traffic** — cut malicious bot traffic by 99.8% with AWS WAF Bot Control; moved hosting Vercel → Amplify → Cloudflare Workers, taking monthly hosting from ~$4.5K to hundreds of dollars
 
