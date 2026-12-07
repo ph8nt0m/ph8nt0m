@@ -21,7 +21,7 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 - **BFF** — moved web, console and wallet traffic behind a NestJS BFF; full cutover with zero 5xx and 48/48 response-parity tests
 - **Cost & traffic** — cut malicious bot traffic by 99.8% with AWS WAF Bot Control; moved hosting Vercel → Amplify → Cloudflare Workers, taking monthly hosting from ~$4.5K to hundreds of dollars
 
-🏆 1st place, Story Track — BUIDL AI Hackathon 2025 (team)
+🏆 1st place, Story Track — BUIDL AI Hackathon 2025
 
 ### Side projects
 | Project | What it does | Stack |
