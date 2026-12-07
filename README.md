@@ -6,18 +6,18 @@ I build products across the whole stack: mobile, web, backend, infrastructure, e
 I started my first company — a cloud hosting business — at 14, and I've been shipping products ever since.
 
 ### Now — Product Engineer at Narrative
-Building **[Capable](https://capable.net)**, a personal insight & growth assistant (news, podcasts, events, community, network), from the first commit to open beta in 3.5 months — as the sole engineer, by designing and running a development system of parallel AI coding agents with strict quality gates.
+Building **[Capable](https://capable.net)**, a personal insight & growth assistant (news, podcasts, events, community, network), from the first commit to open beta in 3.5 months — handling engineering on the early product team, with parallel AI coding agents and strict quality gates.
 
 - **App** — Expo / React Native, 6 languages, OTA updates with code signing, E2E with Maestro
 - **Backend** — 8 services (NestJS + Prisma + PostgreSQL on AWS ECS, Cloudflare Workers), later consolidated into a Turborepo monorepo with OpenAPI / AsyncAPI contracts
 - **Chat** — Cloudflare Workers + Durable Objects, end-to-end encryption with MLS (RFC 9420) via a Rust library bound to iOS / Android / WASM
 - **Infra** — all of AWS and Cloudflare in Terraform, tag-based production promotion and rollback, alerting, runbooks and restore drills
 - **Security** — ran a full audit across every repo: 63 confirmed findings triaged and resolved in 16 days
-- **Product** — owned the product vision and recorded decisions as ADRs
+- **Decisions** — recorded technical decisions as ADRs
 
 ### Before — Rocketpunch (career platform), frontend lead → full stack
 - **Rocketpunch 3.0** — rebuilt the web app with Next.js SSR and owned web releases: 750+ merged PRs, 550+ reviews of teammates' PRs, E2E coverage 15 → 53 scenarios
-- **Non-custodial Web3 wallet** — designed and built solo, front to back: Turnkey MPC, EVM / Solana / Tron, swaps & bridges, gas sponsorship; later split the wallet into its own NestJS service with a zero-downtime cutover
+- **Non-custodial Web3 wallet** — designed and built front to back: Turnkey MPC, EVM / Solana / Tron, swaps & bridges, gas sponsorship; later split the wallet into its own NestJS service with a zero-downtime cutover
 - **rockets.app** — ENS subname service: 3 Solidity contracts (incl. EIP-3668 CCIP-Read L1 resolver), gasless registration via ERC-4337, async pipeline on AWS SQS + Lambda
 - **BFF** — moved web, console and wallet traffic behind a NestJS BFF; full cutover with zero 5xx and 48/48 response-parity tests
 - **Cost & traffic** — cut malicious bot traffic by 99.8% with AWS WAF Bot Control; moved hosting Vercel → Amplify → Cloudflare Workers, taking monthly hosting from ~$4.5K to hundreds of dollars
@@ -39,7 +39,7 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 ### Experience
 | Period | Company | Role |
 |---|---|---|
-| 2026.04 – now | Narrative | Product Engineer — Capable (sole engineer) |
+| 2026.04 – now | Narrative | Product Engineer — Capable |
 | 2025.03 – 2026.03 | Rocketpunch | Frontend Lead — web, mobile app, Web3 wallet, ENS |
 | 2023.10 – 2025.03 | Frism Investment Advisory | Frontend Lead — asset allocation app *Frism*, IBK wealth diagnosis service |
 | 2022.07 – 2023.10 | Dataknows | Frontend Developer — early *Frism* app, real-estate analytics |
