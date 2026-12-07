@@ -15,7 +15,7 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 - **Security** — ran a full audit across every repo: 63 confirmed findings triaged and resolved in 16 days
 - **Product** — owned the product vision and recorded decisions as ADRs
 
-### Also — Rocketpunch (career platform), frontend lead → full stack, still maintaining the platform
+### Before — Rocketpunch (career platform), frontend lead → full stack
 - **Rocketpunch 3.0** — rebuilt the web app with Next.js SSR and owned web releases for 1.5 years: 750+ merged PRs, 550+ reviews of teammates' PRs, E2E coverage 15 → 53 scenarios
 - **Non-custodial Web3 wallet** — designed and built solo, front to back: Turnkey MPC, EVM / Solana / Tron, swaps & bridges, gas sponsorship; later split the wallet into its own NestJS service with a zero-downtime cutover
 - **rockets.app** — ENS subname service: 3 Solidity contracts (incl. EIP-3668 CCIP-Read L1 resolver), gasless registration via ERC-4337, async pipeline on AWS SQS + Lambda
@@ -39,8 +39,8 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 ### Experience
 | Period | Company | Role |
 |---|---|---|
-| 2026.04 – now | Narrative | Product Engineer — Capable (sole engineer); Rocketpunch backend & infra |
-| 2025.03 – now | Rocketpunch | Frontend Lead — web, mobile app, Web3 wallet, ENS; platform maintenance |
+| 2026.04 – now | Narrative | Product Engineer — Capable (sole engineer) |
+| 2025.03 – 2026.03 | Rocketpunch | Frontend Lead — web, mobile app, Web3 wallet, ENS |
 | 2023.10 – 2025.03 | Frism Investment Advisory | Frontend Lead — asset allocation app *Frism*, IBK wealth diagnosis service |
 | 2022.07 – 2023.10 | Dataknows | Frontend Developer — early *Frism* app, real-estate analytics |
 | 2020.05 – 2022.06 | Meta-Up | PM & frontend — 6+ mobile products in parallel |
