@@ -43,7 +43,7 @@ Building **[Capable](https://capable.net)**, a personal insight & growth assista
 | 2023.10 – 2025.03 | Frism Investment Advisory | Frontend Lead — asset allocation app *Frism*, IBK wealth diagnosis service |
 | 2022.07 – 2023.10 | Dataknows | Frontend Developer — early *Frism* app, real-estate analytics |
 | 2020.05 – 2022.06 | Meta-Up | PM & frontend — 6+ mobile products in parallel |
-| 2019.06 – 2020.07 | Ychal | Founder & CEO — *Ychal Cloud*, VPS / bare-metal / colocation hosting |
+| 2017 – 2020.07 | Ychal | Founder & CEO — *Ychal Cloud*, VPS / bare-metal / colocation hosting |
 
 ### Stack
 TypeScript · React Native · Expo · Next.js · NestJS · PostgreSQL · Rust · Solidity · AWS · Cloudflare Workers · Terraform · Claude Code
