@@ -3,7 +3,6 @@
 **Product engineer who ships end to end — planning, building, releasing and operating — with AI agents as teammates.**
 
 I build products across the whole stack: mobile, web, backend, infrastructure, even smart contracts.
-I started my first company — a cloud hosting business — at 14, and I've been shipping products ever since.
 
 ### Now — Product Engineer at Narrative
 Building **[Capable](https://capable.net)**, a personal insight & growth assistant (news, podcasts, events, community, network), from the first commit to open beta in 3.5 months — handling engineering on the early product team, with parallel AI coding agents and strict quality gates.
